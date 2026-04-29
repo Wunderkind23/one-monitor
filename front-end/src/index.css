@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components{
+  /* Login Form styles */
+
+.loginPageContainer{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: #F3F4F6;
+  }
+  
+  .TokenLoginPageContainer{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .logoImgDiv{
+    max-width: 10rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .logoImg{
+    width:auto;
+    height: 2rem;
+    margin-bottom: 0.4rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .loginCard{
+    background-color: white;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border-radius: 0.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    width: 60%;
+  }
+  
+  .welcomeText{
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #A6A6A6;
+  }
+  
+  .emailFieldDiv{
+    margin-bottom: 1rem;
+  }
+  
+  .labelFieldText{
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 400;
+    color: #374151;
+    margin-bottom: 0.5rem;
+  }
+  
+  .inputBox{
+    /* box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); */
+    border-radius: 0.375rem;
+    width: 100%;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-width: 0.02px;
+    
+    border-color: rgb(209, 213, 219, 0.3); 
+    
+  }
+  
+  .inputBox:focus{
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    --ring-color: #6366F1;
+    border-color: #6366F1;
+  }
+  
+  .passwordFieldDiv{
+    margin-bottom: 1rem;
+  }
+  
+  .loginButton{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: 0.375rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    color:#ffffff;
+    background-color: #2bac32;
+  
+    
+  }
+  
+  /* .loginButton:hover{    
+    background-color: #6fd120;
+  } */
+  
+  .loginButton:focus{    
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    box-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+    --ring-offset-width: 2px;
+    box-shadow: 0 0 0 var(--ring-offset-width) var(--ring-offset-color), var(--ring-shadow);
+    --ring-color: #6366F1;
+  }
+
+ 
+  .spinner {
+    width: 1.2rem;
+    height: 1.2rem;
+    border: 3px solid rgba(255, 255, 255, 0.675);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    visibility: hidden;
+    opacity: 0;
+    /* transition: visibility 0s, opacity 0.001s linear; */
+  }
+
+  .search-spinner {
+    width: 1.6rem;
+    height: 1.6rem;
+    border: 3px solid rgba(255, 255, 255, 0.675);
+    border-top: 2px solid rgb(103, 88, 238);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    visibility: hidden;
+    opacity: 0;
+    /* transition: visibility 0s, opacity 0.001s linear; */
+  }
+
+  .loginButton.loading .spinner {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  #SearchBar.loading .search-spinner {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+  }
+
+
+  /* media queries */
+  @media (min-width: 768px) {
+    .loginCard{
+      width: 30%;
+    }
+    
+    .welcomeText{
+      font-size: 1.6rem;
+      line-height: 2rem;
+      font-weight: 900;
+    }
+  
+    .labelFieldText{
+      font-weight: 500;
+    }
+  
+  
+    .logoImgDiv{
+      max-width: 24rem;
+    }
+    
+    .logoImg{
+      width:auto;
+      height: 3rem;
+      margin-bottom: 0.5rem;
+    }
+  }
+}
